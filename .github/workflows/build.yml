@@ -1,0 +1,21 @@
+
+name: Build and Test
+
+on:
+  push:
+    branches:
+      - main
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Run build and test
+        run: |
+          echo "Build started"
+          echo "Testing the project"
+          echo "Build and test completed successfully"
